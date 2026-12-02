@@ -1,5 +1,6 @@
 import { isRouteErrorResponse, useNavigate, useRouteError } from "react-router-dom"
 import Star from "../components/decor/Stars"
+import UnderlinedLink from "../components/layout/UnderlinedLink"
 
 const btn = "rounded-full border border-copper px-6 py-2 text-sm transition-colors hover:bg-copper hover:text-cocoa"
 
@@ -35,8 +36,12 @@ const ErrorPage = () => {
         <div className="h-px w-16 bg-copper/50" />
 
         <div className="flex flex-col gap-3 sm:flex-row">
-          <button type="button" className={btn} onClick={() => navigate("/")}>Home</button>
-          <button type="button" className={btn} onClick={() => (canGoBack ? navigate(-1) : navigate("/"))}>Back</button>
+          <UnderlinedLink key={"error_home"} link={"/"} text="Home" />
+          <button type="button" className={btn}
+            onClick={() => (canGoBack ? navigate(-1) : navigate("/"))}
+          >
+            Back
+          </button>
         </div>
       </div>
     </section>
