@@ -4,11 +4,26 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Portfolio of Lawrence: software engineering, DevOps and data engineering projects." />
+    <meta name="theme-color" content="#e4c6a2" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#4f2b1e" media="(prefers-color-scheme: dark)" />
+    <meta property="og:title" content="Lawrence ❀ Portfolio" />
+    <meta property="og:type" content="website" />
     <title>Lawrence ❀ Portfolio</title>
-    <script type="module" crossorigin src="/assets/index-DUmylvGJ.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BM074M-j.css">
+    <script>
+      // Apply the saved/system theme before first paint to avoid a light-mode flash.
+      try {
+        var t = localStorage.getItem("theme");
+        if (t === "dark" || (t !== "light" && matchMedia("(prefers-color-scheme: dark)").matches)) {
+          document.documentElement.classList.add("dark");
+        }
+      } catch (e) {}
+    </script>
+    <script type="module" crossorigin src="/assets/index-0BSwPAYt.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-NO-du76p.css">
   </head>
   <body>
     <div id="root"></div>
+    <noscript>This portfolio needs JavaScript to display its content.</noscript>
   </body>
 </html>
