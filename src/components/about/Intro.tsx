@@ -2,20 +2,17 @@ import { GraduationCap } from "lucide-react"
 import UnderlinedLink from "../layout/UnderlinedLink"
 import Chip from "../layout/Chip"
 import { truncate } from "../../utils/truncate"
-import type { AboutProps } from "../../types/AboutProps.type"
 import type { About } from "../../content"
 import { PerfumeWave, Skate } from "../decor/Icons"
 
 const sectionTitle = "font-greeting text-4xl text-copper"
 const hobbyIcons = { fragrance: <PerfumeWave className="size-6" />, skate: <Skate className="size-6" /> }
-const edge = "border-walnut dark:border-copper"
 
 type Props = About & { isHome: boolean }
 
 const Intro: React.FC<Props> = ({
-  isHome, greeting, intro, maxChars, photo, photoAlt, callouts, timeline, focus, skills, hobbies,
+  isHome, greeting, intro, maxChars, photo, photoAlt, timeline, focus, skills, hobbies,
 }) => {
-  const Greeting = isHome ? "h3" : "h2"
 
   return (
     <>

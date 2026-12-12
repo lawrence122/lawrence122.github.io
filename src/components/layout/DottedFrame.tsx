@@ -10,8 +10,7 @@ type Props = PropsWithChildren<{
 }>
 
 /** Full-width dashed frame with a script title and corner stars. */
-const DottedFrame: React.FC<Props> = ({ id, title, level = 1, children }) => {
-  const Heading = level === 1 ? "h1" : "h2"
+const DottedFrame: React.FC<Props> = ({ id, title, children }) => {
 
   return (
     <section id={id} aria-labelledby={`${id}-title`} className="mx-auto w-full max-w-450 px-8 py-12 md:px-14 lg:px-16">
