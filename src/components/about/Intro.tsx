@@ -3,17 +3,19 @@ import UnderlinedLink from "../layout/UnderlinedLink"
 import Chip from "../layout/Chip"
 import { truncate } from "../../utils/truncate"
 import type { AboutProps } from "../../types/AboutProps.type"
-import Skate, { PerfumeWave } from "../../assets/Icons"
+import type { About } from "../../content"
+import { PerfumeWave, Skate } from "../decor/Icons"
 
-const h = "font-greeting text-4xl text-copper"
-const icons = { fragrance: <PerfumeWave className="size-6" />, skate: <Skate className="size-6" /> }
+const sectionTitle = "font-greeting text-4xl text-copper"
+const hobbyIcons = { fragrance: <PerfumeWave className="size-6" />, skate: <Skate className="size-6" /> }
 const edge = "border-walnut dark:border-copper"
 
-const Intro: React.FC<AboutProps & { isHome: boolean }> = ({
-  isHome, greeting, intro, maxChars = 260, photo, photoAlt, callouts, timeline, focus, skills, hobbies,
+type Props = About & { isHome: boolean }
+
+const Intro: React.FC<Props> = ({
+  isHome, greeting, intro, maxChars, photo, photoAlt, callouts, timeline, focus, skills, hobbies,
 }) => {
-  // keeps the blank-line paragraph breaks
-  const paragraphs = intro.split(/\n\s*\n/).map((p) => p.replace(/\s+/g, " ").trim())
+  const Greeting = isHome ? "h3" : "h2"
 
   return (
     <>
@@ -51,9 +53,9 @@ const Intro: React.FC<AboutProps & { isHome: boolean }> = ({
         <div className="flex flex-col items-start gap-4 pb-4 sm:pl-2 lg:pl-5">
           <h2 className="font-greeting text-5xl leading-tight sm:text-6xl">{greeting}</h2>
           {isHome ? (
-            <p className="max-w-prose text-base leading-relaxed sm:text-lg">{truncate(paragraphs.join(" "), maxChars)}</p>
+            <p className="max-w-prose text-base leading-relaxed sm:text-lg">{truncate(intro.join(" "), maxChars)}</p>
           ) : (
-            paragraphs.map((p, i) => <p key={i} className="max-w-prose text-base leading-relaxed sm:text-lg">{p}</p>)
+            intro.map((p, i) => <p key={i} className="max-w-prose text-base leading-relaxed sm:text-lg">{p}</p>)
           )}
           {isHome && <UnderlinedLink link="/about" key={""} />}
         </div>
@@ -62,7 +64,7 @@ const Intro: React.FC<AboutProps & { isHome: boolean }> = ({
       {!isHome && (
         <div className="text-left grid gap-14 px-4 pb-12 sm:px-6 lg:grid-cols-12 lg:px-12">
           <section className="space-y-6 lg:col-span-7">
-            <h2 className={h}><GraduationCap className="mr-2 inline" />Path</h2>
+            <h2 className={sectionTitle}><GraduationCap className="mr-2 inline" />Path</h2>
             <ol className="space-y-6 border-l-2 border-dashed border-copper pl-6">
               {timeline.map((t) => (
                 <li key={t.title}>
@@ -75,7 +77,7 @@ const Intro: React.FC<AboutProps & { isHome: boolean }> = ({
           </section>
 
           <section className="space-y-6 lg:col-span-5">
-            <h2 className={h}>What I focus on</h2>
+            <h2 className={sectionTitle}>What I focus on</h2>
             {focus.map((f) => (
               <div key={f.title}>
                 <h3 className="text-xl">{f.title}</h3>
@@ -85,7 +87,7 @@ const Intro: React.FC<AboutProps & { isHome: boolean }> = ({
           </section>
 
           <section className="space-y-5 lg:col-span-12">
-            <h2 className={h}>Toolbox</h2>
+            <h2 className={sectionTitle}>Toolbox</h2>
             <div className="grid gap-6 md:grid-cols-3">
               {Object.entries(skills).map(([group, items]) => (
                 <div key={group}>
@@ -97,13 +99,13 @@ const Intro: React.FC<AboutProps & { isHome: boolean }> = ({
           </section>
 
           <section className="space-y-6 lg:col-span-12">
-            <h2 className={h}>Beyond the code</h2>
+            <h2 className={sectionTitle}>Beyond the code</h2>
             <div className="grid gap-8 md:grid-cols-2">
               {hobbies.map((x) => {
                 return (
                   <div key={x.title} className="rounded-2xl border border-copper/50 p-6">
                     <div className="flex flex-row gap-4">
-                      {icons[x.icon]}
+                      {hobbyIcons[x.icon]}
                       <h3 className="flex text-xl justify-center items-center font-serif">{x.title}</h3>
                     </div>
                     <p className="mt-2 leading-relaxed opacity-90">{x.text}</p>

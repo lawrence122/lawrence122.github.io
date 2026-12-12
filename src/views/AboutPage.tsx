@@ -1,12 +1,15 @@
 import DottedFrame from "../components/layout/DottedFrame"
-import Intro from "../components/pages/Intro"
-import { aboutMeData } from "../utils/ProjectData"
+import Intro from "../components/about/Intro"
+import { about, site } from "../content"
 
 const AboutPage = () => {
   return (
-    <main className="h-full overflow-x-hidden px-4 sm:px-8 lg:px-12">
-      <DottedFrame id={"about_me"} title={"About Me"} children={<Intro isHome={false} {...aboutMeData} />} />
-    </main>
+    <>
+      <title>{`About | ${site.name}`}</title>
+      <DottedFrame id="about" title="About Me">
+        <Intro isHome={false} {...about} />
+      </DottedFrame>
+    </>
   )
 }
 

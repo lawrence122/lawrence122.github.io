@@ -1,0 +1,64 @@
+{
+  "greeting": "Bonjour",
+  "intro": [
+    "I’m a software engineer with a passion for building technology that not only works but matters. With a background in software engineering and further studies in management analytics, I’m particularly drawn to the intersection of infrastructure, DevOps, and data; building reliable pipelines, strengthening systems, and making data trustworthy and actionable.",
+    "But my curiosity doesn't stop at technology. I enjoy exploring how different industries evolve, innovate, and shape the way we experience the world.",
+    "At my core, I’m driven by curiosity, continuous learning, and the desire to create meaningful impact. As I grow in my career, I also hope to make room for something beyond building systems: sharing knowledge, mentoring others, and helping people find their own path in technology."
+  ],
+  "maxChars": 260,
+  "photo": "",
+  "photoAlt": "Portrait",
+  "timeline": [
+    {
+      "when": "Undergraduate",
+      "title": "B.Eng. Software Engineering",
+      "text": "Algorithms, systems design and team projects shipped end to end."
+    },
+    {
+      "when": "Graduate",
+      "title": "M.Sc. Management Analytics",
+      "text": "Applied statistics, optimisation and turning messy operational data into decisions."
+    }
+  ],
+  "focus": [
+    {
+      "title": "Data engineering",
+      "text": "Batch and streaming pipelines, warehouse modelling, data quality and orchestration."
+    },
+    {
+      "title": "Telecommunication",
+      "text": "Network performance data, telemetry at scale, and the analytics around them."
+    }
+  ],
+  "skills": {
+    "Languages": [
+      "Python",
+      "TypeScript",
+      "SQL"
+    ],
+    "Data & infra": [
+      "Airflow",
+      "Kafka",
+      "dbt",
+      "PostgreSQL",
+      "Docker"
+    ],
+    "Analytics": [
+      "pandas",
+      "scikit-learn",
+      "Power BI"
+    ]
+  },
+  "hobbies": [
+    {
+      "title": "Fragrances",
+      "icon": "fragrance",
+      "text": "I collect and review perfumes, and layer notes the way I'd compose a query: deliberately, then iterating."
+    },
+    {
+      "title": "Roller skating",
+      "icon": "skate",
+      "text": "Weekend rinks and outdoor sessions. It's where I switch off and practise getting back up."
+    }
+  ]
+}

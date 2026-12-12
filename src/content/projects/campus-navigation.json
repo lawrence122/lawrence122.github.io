@@ -1,0 +1,32 @@
+{
+  "title": "Campus Navigation",
+  "summary": "A mobile campus navigation app that helps Concordia students and visitors find buildings, classrooms, and facilities through interactive maps, location-based services, and indoor and outdoor routing.",
+  "description": [
+    "Concordia Campus Navigation is a mobile navigation application designed to help students, faculty, and visitors navigate Concordia University's SGW and Loyola campuses. Featuring interactive campus maps, location-based navigation, and indoor and outdoor directions, the application simplifies finding buildings, classrooms, and campus facilities. It aims to make navigating the university more accessible, intuitive, and efficient."
+  ],
+  "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200&auto=format&fit=crop&q=60",
+  "imageAlt": "Analytics dashboard on a laptop screen",
+  "shape": "oval",
+  "hanging": true,
+  "github": "https://github.com/cristina-trofimov/concordia_campus_navigation",
+  "skills": [
+    "React Native",
+    "Expo",
+    "Node.js",
+    "Mapbox",
+    "Google Maps API",
+    "Google Places",
+    "GeoJSON",
+    "Turf.js",
+    "GPS / Geolocation",
+    "Detox",
+    "Maestro",
+    "Android Studio"
+  ],
+  "tags": [
+    "mobile",
+    "maps"
+  ],
+  "order": 20,
+  "featured": true
+}

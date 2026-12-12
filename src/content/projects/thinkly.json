@@ -1,0 +1,32 @@
+{
+  "title": "Thinkly",
+  "summary": "An interactive coding platform designed to make algorithmic problem-solving more engaging through coding challenges, multi-language support, real-time leaderboards, and collaborative learning features.",
+  "description": [
+    "An interactive coding and learning platform built for AlgoTime, a weekly programming workshop at Concordia University. It brings algorithmic challenges, multi-language code submissions, real-time leaderboards, and collaborative learning tools into one place. Designed to make coding more engaging and accessible, Thinkly helps students practice problem-solving, track their progress, and learn together."
+  ],
+  "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=1200&auto=format&fit=crop&q=60",
+  "imageAlt": "Students collaborating at a table with laptops",
+  "shape": "rect",
+  "github": "https://github.com/cristina-trofimov/thinkly",
+  "demoVideo": "https://drive.google.com/file/d/1gcxGll-pS_tuoidQD6Yqii74XNXEA9iz/view?usp=drive_link",
+  "skills": [
+    "Real-Time Systems",
+    "TypeScript",
+    "Python",
+    "WebSockets",
+    "REST API integration",
+    "FastAPI",
+    "Docker",
+    "CI/CD",
+    "Jest",
+    "Cypress",
+    "Pytest",
+    "SonarQube"
+  ],
+  "tags": [
+    "web",
+    "full-stack"
+  ],
+  "order": 10,
+  "featured": true
+}

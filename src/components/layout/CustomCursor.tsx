@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react"
-import { SparkleBold, SparkleSlim } from "../decor/Stars"
+import { SparkleBold, SparkleSlim } from "../decor/Icons"
 
 export default function CustomCursor() {
   const [position, setPosition] = useState({ x: -100, y: -100 })
